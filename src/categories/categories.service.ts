@@ -14,7 +14,6 @@ export class CategoriesService {
   findAll() {
     return this.repository.findMany();
   }
-
   async findOne(id: number) {
     const category = await this.repository.findOne(id);
     if (!category) {
