@@ -20,6 +20,7 @@ import { UpdateCategoryDto } from './dto/update-category.dto';
 export class CategoriesController {
   constructor(private readonly categoriesService: CategoriesService) {}
 
+  
   @Post()
   @ApiOperation({ summary: 'Create a category' })
   create(@Body() dto: CreateCategoryDto) {
