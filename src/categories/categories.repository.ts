@@ -14,6 +14,7 @@ export class CategoriesRepository {
   findMany(): Promise<Category[]> {
     return this.prisma.category.findMany({ orderBy: { name: 'asc' } });
   }
+  
 
   findOne(id: number): Promise<Category | null> {
     return this.prisma.category.findUnique({ where: { id } });
